@@ -1,0 +1,196 @@
+<!-- 01 Projetos: cabeçalho, filtro em abas com busca, seis cards (print, número vermelho, nome, categoria/ano) e a
+     faixa das ferramentas. Os cards montam em paralelo; depois um agente testa o filtro. -->
+<section class="secao projetos" id="projetos" data-montagem="projetos" data-reforco="4">
+  <div class="secao__dentro">
+    <div class="secao__topo">
+      <div>
+        <span class="secao__rotulo" data-camada="texto">01 / Projetos selecionados</span>
+        <h2 class="titulo-grot" data-camada="texto" data-ajusta="64,0">Site no ar. Cliente no WhatsApp<span class="pq">.</span></h2>
+      </div>
+      <a class="link-seta sel" href="#todos" data-camada="texto"><span>Todos os projetos</span> <svg class="ico" aria-hidden="true"><use href="#u-dir"/></svg></a>
+    </div>
+
+    <div class="projetos__barra">
+      <div class="abas filtro" role="group" aria-label="Filtrar projetos" data-teste="1,0">
+        <button class="aba" type="button" data-filtro="todos" aria-pressed="true" data-camada="texto">Todos</button>
+        <button class="aba" type="button" data-filtro="sistemas" aria-pressed="false" data-camada="texto">Sistemas</button>
+        <button class="aba" type="button" data-filtro="barbearias" aria-pressed="false" data-camada="texto">Barbearias</button>
+        <button class="aba" type="button" data-filtro="beleza" aria-pressed="false" data-camada="texto">Beleza</button>
+        <button class="aba" type="button" data-filtro="negocios" aria-pressed="false" data-camada="texto">Negócios</button>
+      </div>
+      <label class="busca">
+        <svg class="ico" aria-hidden="true"><use href="#u-busca"/></svg>
+        <span class="busca__rotulo" data-camada="texto">Buscar</span>
+        <input class="busca__campo" type="search" placeholder="Nome ou categoria" autocomplete="off" data-camada="bloco" />
+      </label>
+    </div>
+
+    <ul class="projetos__grade" data-duplica>
+      <li class="projeto" data-tipo="sistemas" data-busca="varelli consultancy tráfego pago google meu negócio gestão comercial saas">
+        <a class="projeto__link" href="https://varelli-consultancy-site.vercel.app" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/img/proj-varelli.webp" width="1280" height="800" alt="Site e sistema da Varelli Consultancy, com o título Sua empresa vista, lembrada e escolhida" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Sistema</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">01</strong>
+            <span class="projeto__nome" data-camada="texto">Varelli Consultancy</span>
+            <span class="projeto__meta" data-camada="texto">Sistema / 2026</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+      <li class="projeto" data-tipo="sistemas" data-busca="o retorno agenda whatsapp lembrete barbearia salão manicure estética">
+        <a class="projeto__link" href="https://oretorno.varellilondon.com" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/img/proj-retorno.webp" width="1280" height="800" alt="Site do O Retorno, agenda online com lembrete no WhatsApp" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Sistema SaaS</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">02</strong>
+            <span class="projeto__nome" data-camada="texto">O Retorno</span>
+            <span class="projeto__meta" data-camada="texto">SaaS / 2026</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+      <li class="projeto" data-tipo="negocios" data-busca="dugran padaria restaurante jardim botânico">
+        <a class="projeto__link" href="https://dugran.vercel.app" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/img/proj-dugran.webp" width="1280" height="800" alt="Site da Dugran, padaria e restaurante no Jardim Botânico" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Site</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">03</strong>
+            <span class="projeto__nome" data-camada="texto">Dugran</span>
+            <span class="projeto__meta" data-camada="texto">Negócio local / 2026</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+      <li class="projeto" data-tipo="negocios" data-busca="six wowness club academia noroeste lago sul">
+        <a class="projeto__link" href="https://six-wowness-club.vercel.app" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/img/proj-six.webp" width="1280" height="800" alt="Site da SIX WOWness Club, academia em Brasília" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Site</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">04</strong>
+            <span class="projeto__nome" data-camada="texto">SIX WOWness Club</span>
+            <span class="projeto__meta" data-camada="texto">Negócio local / 2026</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+      <li class="projeto" data-tipo="beleza" data-busca="studio glamour vip salão beleza jardim botânico">
+        <a class="projeto__link" href="https://studio-glamour-vip.vercel.app" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/img/proj-glamour.webp" width="1280" height="800" alt="Site do Studio Glamour VIP, salão de beleza" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Site</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">05</strong>
+            <span class="projeto__nome" data-camada="texto">Studio Glamour VIP</span>
+            <span class="projeto__meta" data-camada="texto">Beleza / 2026</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+      <li class="projeto" data-tipo="barbearias" data-busca="rodrigues barber barbearia ceilândia p norte">
+        <a class="projeto__link" href="https://rodrigues-barber.vercel.app" target="_blank" rel="noopener">
+          <span class="projeto__img" data-camada="foto"><img src="/img/proj-rodrigues.webp" width="1280" height="800" alt="Site da Rodrigues Barber, barbearia na P Norte" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Site</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">06</strong>
+            <span class="projeto__nome" data-camada="texto">Rodrigues Barber</span>
+            <span class="projeto__meta" data-camada="texto">Barbearia / 2026</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+    </ul>
+    <p class="projetos__vazio" hidden>Nenhum projeto com esse nome. <button type="button" class="projetos__limpa">Limpar a busca</button></p>
+  </div>
+
+  <!-- ferramentas: faixa que corre sozinha (pausa, setas) e "ver todas" abre a grade com os nomes -->
+  <div class="secao__dentro ferramentas" data-montagem="ferramentas">
+    <div class="ferramentas__topo">
+      <p class="ferramentas__titulo"><span data-camada="texto">Feito com</span><strong data-camada="texto">As ferramentas de sempre.</strong></p>
+      <div class="ferramentas__ctl">
+        <button class="ferramentas__todas" type="button" aria-expanded="false" data-camada="texto"><span class="ferramentas__todas-t">Ver todas (16)</span> <svg class="ico" aria-hidden="true"><use href="#u-mais"/></svg></button>
+        <button class="ferramentas__btn ferramentas__pausa" type="button" aria-label="Pausar a faixa" aria-pressed="false" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-pausa"/></svg></button>
+        <button class="ferramentas__btn" type="button" aria-label="Voltar" data-passo="-1" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-esq-v"/></svg></button>
+        <button class="ferramentas__btn" type="button" aria-label="Avançar" data-passo="1" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-dir-v"/></svg></button>
+      </div>
+    </div>
+    <div class="ferramentas__janela">
+      <ul class="ferramentas__trilho">
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-html5"/></svg><span>HTML5</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-css3"/></svg><span>CSS3</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-javascript"/></svg><span>JavaScript</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-typescript"/></svg><span>TypeScript</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-react"/></svg><span>React</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-nextdotjs"/></svg><span>Next.js</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-tailwindcss"/></svg><span>Tailwind CSS</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-vite"/></svg><span>Vite</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-supabase"/></svg><span>Supabase</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-postgresql"/></svg><span>Postgres</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-php"/></svg><span>PHP</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-mysql"/></svg><span>MySQL</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-git"/></svg><span>Git</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-vercel"/></svg><span>Vercel</span></li>
+        <li data-camada="bloco"><svg aria-hidden="true"><use href="#i-netlify"/></svg><span>Netlify</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Todos os sites: galeria estática com todos os projetos no ar (sem montagem pelos agentes). -->
+<section class="secao galeria" id="todos">
+  <div class="secao__dentro">
+    <div class="secao__topo">
+      <div>
+        <span class="secao__rotulo">Todos os projetos</span>
+        <h2 class="titulo-grot">44 sites e sistemas no ar<span class="pq">.</span></h2>
+      </div>
+      <p class="galeria__lado">Clique para abrir o site</p>
+    </div>
+    <ul class="galeria__grade">
+        <li><a class="site sel" href="https://varelli-consultancy-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/varelli-consultancy-site.webp" width="640" height="400" alt="Site Varelli Consultancy" loading="lazy" decoding="async" /><span class="site__nome">Varelli Consultancy</span><span class="site__cat">Sistema</span></a></li>
+        <li><a class="site sel" href="https://oretorno.varellilondon.com" target="_blank" rel="noopener"><img src="/img/sites/o-retorno.webp" width="640" height="400" alt="Site O Retorno" loading="lazy" decoding="async" /><span class="site__nome">O Retorno</span><span class="site__cat">Sistema</span></a></li>
+        <li><a class="site sel" href="https://escolheae.varellilondon.com" target="_blank" rel="noopener"><img src="/img/sites/escolheae.webp" width="640" height="400" alt="Site Escolheaê" loading="lazy" decoding="async" /><span class="site__nome">Escolheaê</span><span class="site__cat">Sistema</span></a></li>
+        <li><a class="site sel" href="https://barbearia-marquez-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-marquez-site.webp" width="640" height="400" alt="Site Barbearia Marquez" loading="lazy" decoding="async" /><span class="site__nome">Barbearia Marquez</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://rodrigues-barber.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/rodrigues-barber.webp" width="640" height="400" alt="Site Rodrigues Barber" loading="lazy" decoding="async" /><span class="site__nome">Rodrigues Barber</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-adao-vercel.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-adao.webp" width="640" height="400" alt="Site Barbearia do Adão" loading="lazy" decoding="async" /><span class="site__nome">Barbearia do Adão</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbeariaal.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-al.webp" width="640" height="400" alt="Site Barbearia AL" loading="lazy" decoding="async" /><span class="site__nome">Barbearia AL</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-american-vercel.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-american.webp" width="640" height="400" alt="Site Barbearia American" loading="lazy" decoding="async" /><span class="site__nome">Barbearia American</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-barbosa-vercel.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-barbosa.webp" width="640" height="400" alt="Site Barbosa&#x27;s Barber e Tattoo" loading="lazy" decoding="async" /><span class="site__nome">Barbosa&#x27;s Barber e Tattoo</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-barony-vercel.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-barony.webp" width="640" height="400" alt="Site Barbearia Dom Barony" loading="lazy" decoding="async" /><span class="site__nome">Barbearia Dom Barony</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-jacy.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-jacy.webp" width="640" height="400" alt="Site Jacy Barber Shop" loading="lazy" decoding="async" /><span class="site__nome">Jacy Barber Shop</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-kane.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-kane.webp" width="640" height="400" alt="Site Kane Barber Club" loading="lazy" decoding="async" /><span class="site__nome">Kane Barber Club</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-mens.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-mens.webp" width="640" height="400" alt="Site Mens Club" loading="lazy" decoding="async" /><span class="site__nome">Mens Club</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-morais.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-morais.webp" width="640" height="400" alt="Site Barbearia Morais" loading="lazy" decoding="async" /><span class="site__nome">Barbearia Morais</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-nogueira-ten.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-nogueira.webp" width="640" height="400" alt="Site Barbearia Nogueira" loading="lazy" decoding="async" /><span class="site__nome">Barbearia Nogueira</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-theboss.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-theboss.webp" width="640" height="400" alt="Site Barbearia The Boss" loading="lazy" decoding="async" /><span class="site__nome">Barbearia The Boss</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://barbearia-ts-vercel.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/barbearia-ts.webp" width="640" height="400" alt="Site TS Barbearia" loading="lazy" decoding="async" /><span class="site__nome">TS Barbearia</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://lk-do-corte.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/lk-do-corte.webp" width="640" height="400" alt="Site LK do Corte" loading="lazy" decoding="async" /><span class="site__nome">LK do Corte</span><span class="site__cat">Barbearia</span></a></li>
+        <li><a class="site sel" href="https://studio-glamour-vip.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/studio-glamour-vip.webp" width="640" height="400" alt="Site Studio Glamour VIP" loading="lazy" decoding="async" /><span class="site__nome">Studio Glamour VIP</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://angels-nails-livid.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/angels-nails.webp" width="640" height="400" alt="Site Angels Nails designers" loading="lazy" decoding="async" /><span class="site__nome">Angels Nails designers</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://zeth-nail.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/zeth-nail.webp" width="640" height="400" alt="Site Studio Zeth Nail" loading="lazy" decoding="async" /><span class="site__nome">Studio Zeth Nail</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://juliana-nails-chi.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/juliana-nails.webp" width="640" height="400" alt="Site Juliana Marques Nails" loading="lazy" decoding="async" /><span class="site__nome">Juliana Marques Nails</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://salao-sandra-cardoso.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/salao-sandra-cardoso.webp" width="640" height="400" alt="Site Salão Sandra Cardoso" loading="lazy" decoding="async" /><span class="site__nome">Salão Sandra Cardoso</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://wanderson-matos.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/wanderson-matos.webp" width="640" height="400" alt="Site Studio Wanderson Matos" loading="lazy" decoding="async" /><span class="site__nome">Studio Wanderson Matos</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://beirolene-beautypro.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/beirolene-beautypro.webp" width="640" height="400" alt="Site Beirolene Beauty" loading="lazy" decoding="async" /><span class="site__nome">Beirolene Beauty</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://espaco-ceica-leticia.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/espaco-ceica-leticia.webp" width="640" height="400" alt="Site Espaço Ceiça Letícia" loading="lazy" decoding="async" /><span class="site__nome">Espaço Ceiça Letícia</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://bene-centro-estetico-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/bene-centro-estetico.webp" width="640" height="400" alt="Site Bene Centro Estético" loading="lazy" decoding="async" /><span class="site__nome">Bene Centro Estético</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://ducorpo-estetica-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/ducorpo-estetica.webp" width="640" height="400" alt="Site Du’Corpo Estética" loading="lazy" decoding="async" /><span class="site__nome">Du’Corpo Estética</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://giolaser-ceilandia.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/giolaser-ceilandia.webp" width="640" height="400" alt="Site GiOlaser Ceilândia" loading="lazy" decoding="async" /><span class="site__nome">GiOlaser Ceilândia</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://turbinada-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/turbinada-site.webp" width="640" height="400" alt="Site Turbinada" loading="lazy" decoding="async" /><span class="site__nome">Turbinada</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://sensatto-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/sensatto-site.webp" width="640" height="400" alt="Site Sensatto" loading="lazy" decoding="async" /><span class="site__nome">Sensatto</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://jessica-cruz.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/jessica-cruz.webp" width="640" height="400" alt="Site Dra. Jessica Cruz" loading="lazy" decoding="async" /><span class="site__nome">Dra. Jessica Cruz</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://js-estetica-avancada-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/js-estetica-avancada.webp" width="640" height="400" alt="Site JS Estética Avançada" loading="lazy" decoding="async" /><span class="site__nome">JS Estética Avançada</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://viver-bem-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/viver-bem.webp" width="640" height="400" alt="Site Centro Estético Viver Bem" loading="lazy" decoding="async" /><span class="site__nome">Centro Estético Viver Bem</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://liberty-depilacao-laser-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/liberty-depilacao-laser.webp" width="640" height="400" alt="Site Liberty Depilação Laser" loading="lazy" decoding="async" /><span class="site__nome">Liberty Depilação Laser</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://olaser-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/olaser.webp" width="640" height="400" alt="Site oLaser" loading="lazy" decoding="async" /><span class="site__nome">oLaser</span><span class="site__cat">Beleza e estética</span></a></li>
+        <li><a class="site sel" href="https://dugran.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/dugran.webp" width="640" height="400" alt="Site Dugran" loading="lazy" decoding="async" /><span class="site__nome">Dugran</span><span class="site__cat">Negócio local</span></a></li>
+        <li><a class="site sel" href="https://six-wowness-club.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/six-wowness-club.webp" width="640" height="400" alt="Site SIX WOWness Club" loading="lazy" decoding="async" /><span class="site__nome">SIX WOWness Club</span><span class="site__cat">Negócio local</span></a></li>
+        <li><a class="site sel" href="https://select-veiculos.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/select-veiculos.webp" width="640" height="400" alt="Site Select Veículos DF" loading="lazy" decoding="async" /><span class="site__nome">Select Veículos DF</span><span class="site__cat">Negócio local</span></a></li>
+        <li><a class="site sel" href="https://belaforma.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/belaforma.webp" width="640" height="400" alt="Site BelaForma Studio" loading="lazy" decoding="async" /><span class="site__nome">BelaForma Studio</span><span class="site__cat">Negócio local</span></a></li>
+        <li><a class="site sel" href="https://doce-encanto-lyart.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/doce-encanto.webp" width="640" height="400" alt="Site Doce Encanto" loading="lazy" decoding="async" /><span class="site__nome">Doce Encanto</span><span class="site__cat">Negócio local</span></a></li>
+        <li><a class="site sel" href="https://vivaleve-site.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/vivaleve-site.webp" width="640" height="400" alt="Site Vivaleve" loading="lazy" decoding="async" /><span class="site__nome">Vivaleve</span><span class="site__cat">Negócio local</span></a></li>
+        <li><a class="site sel" href="https://vivaleve-natal.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/vivaleve-natal.webp" width="640" height="400" alt="Site Vivaleve · Kit Natal" loading="lazy" decoding="async" /><span class="site__nome">Vivaleve · Kit Natal</span><span class="site__cat">Negócio local</span></a></li>
+        <li><a class="site sel" href="https://warriorbabe-demo2.vercel.app" target="_blank" rel="noopener"><img src="/img/sites/guerreira-demo2.webp" width="640" height="400" alt="Site WarriorBabe (demo)" loading="lazy" decoding="async" /><span class="site__nome">WarriorBabe (demo)</span><span class="site__cat">Negócio local</span></a></li>
+    </ul>
+  </div>
+</section>
